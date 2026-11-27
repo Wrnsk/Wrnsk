@@ -41,7 +41,7 @@
   
 <!-- do not work anymore :( 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Netrivial)](https://github.com/Netrivial/github-readme-stats) -->
-![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Netrivial&layout=compact&theme=shades-of-purple)
+![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Wrnsk&layout=compact&theme=shades-of-purple)
 &nbsp; &nbsp;&nbsp; &nbsp;&nbsp;<img width="350" src="./Gifs/gif2.gif">
 
 &nbsp;
@@ -50,7 +50,7 @@
 &nbsp;
 &nbsp;
 
-<img height="160" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Netrivial&repo=Arion&theme=shades-of-purple"/>
+<img height="160" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Wrnsk&repo=Arion&theme=shades-of-purple"/>
 &nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;&nbsp; &nbsp;<img src="./Gifs/gif3.gif" width="250px" height="250px"/>
 
 &nbsp;
@@ -73,7 +73,7 @@
 ### 👁 Profile Views
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Netrivial&label=Profile%20views&color=0e75b6&style=flat" alt="Netrivial" />
+  <img src="https://komarev.com/ghpvc/?username=Wrnsk&label=Profile%20views&color=0e75b6&style=flat" alt="Wrnsk" />
 </p>
 
 &nbsp;
